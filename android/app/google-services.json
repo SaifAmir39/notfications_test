@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "967826451713",
+    "project_id": "notfactions-test",
+    "storage_bucket": "notfactions-test.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:967826451713:android:5f48f7a42b6b48220e3f00",
+        "android_client_info": {
+          "package_name": "com.example.notfications_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUaIeBw5PYTlutCmYV630tsqOMBZ96eCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
